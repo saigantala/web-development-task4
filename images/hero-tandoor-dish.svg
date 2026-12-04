@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-labelledby="dishTitle dishDesc">
+  <title id="dishTitle">Spice &amp; Ember Signature Coastal Tandoor Platter</title>
+  <desc id="dishDesc">Warm charcoal stoneware background with a handcrafted ceramic plate holding tandoor-charred prawns, saffron rice, fresh lime, and charred flatbread.</desc>
+  <defs>
+    <radialGradient id="emberGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#78350f" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1c1917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plateRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafaf9"/>
+      <stop offset="100%" stop-color="#d6d3d1"/>
+    </linearGradient>
+    <linearGradient id="prawnGlaze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="60%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="naanCrust" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="70%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stoneware Tabletop -->
+  <rect width="600" height="450" rx="18" fill="#1c1917"/>
+  <circle cx="300" cy="225" r="220" fill="url(#emberGlow)"/>
+
+  <!-- Subtle Ember Sparks -->
+  <circle cx="95" cy="88" r="3" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="515" cy="96" r="2.5" fill="#fbbf24" opacity="0.7"/>
+  <circle cx="490" cy="365" r="3.5" fill="#f59e0b" opacity="0.65"/>
+  <circle cx="118" cy="358" r="2.5" fill="#fb923c" opacity="0.75"/>
+
+  <!-- Ceramic Serving Plate -->
+  <circle cx="300" cy="225" r="164" fill="#292524" stroke="#44403c" stroke-width="4"/>
+  <circle cx="300" cy="225" r="150" fill="url(#plateRim)"/>
+  <circle cx="300" cy="225" r="126" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="2"/>
+
+  <!-- Saffron Basmati Mound -->
+  <ellipse cx="250" cy="260" rx="68" ry="48" fill="#fef3c7"/>
+  <ellipse cx="250" cy="256" rx="58" ry="38" fill="#fde68a"/>
+  <path d="M215 248c18-10 48-10 70 0" stroke="#d97706" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <path d="M225 264c15-7 35-7 52 0" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+  <!-- Tandoor-Blistered Flatbread -->
+  <path d="M312 130c48 4 86 38 78 74-6 26-44 38-78 24-28-12-36-44-22-72 6-13 13-27 22-26z" fill="url(#naanCrust)"/>
+  <ellipse cx="348" cy="172" rx="11" ry="7" fill="#451a03" opacity="0.65"/>
+  <ellipse cx="322" cy="194" rx="8" ry="5" fill="#451a03" opacity="0.55"/>
+  <ellipse cx="364" cy="198" rx="7" ry="4.5" fill="#451a03" opacity="0.6"/>
+
+  <!-- Charred Malabar Tiger Prawns -->
+  <g transform="translate(215, 165) rotate(-18)">
+    <path d="M0 24c16-24 52-24 68-4 8 10 4 24-8 28-8-12-22-18-38-14-9 2-15 6-22-10z" fill="url(#prawnGlaze)"/>
+    <path d="M22 10c4 5 6 11 5 17M38 9c3 6 4 12 2 18" stroke="#451a03" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(275, 212) rotate(12)">
+    <path d="M0 24c16-24 54-24 70-4 8 10 4 24-8 28-8-12-22-18-38-14-9 2-15 6-24-10z" fill="url(#prawnGlaze)"/>
+    <path d="M24 10c4 5 6 11 5 17M40 9c3 6 4 12 2 18" stroke="#451a03" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Coastal Lime Wedge & Curry Leaf Garnish -->
+  <g transform="translate(345, 275)">
+    <path d="M-24 0a24 24 0 0 0 48 0z" fill="#65a30d"/>
+    <path d="M-19 0a19 19 0 0 0 38 0z" fill="#d9f99d"/>
+  </g>
+  <ellipse cx="265" cy="215" rx="14" ry="5" transform="rotate(-35 265 215)" fill="#15803d"/>
+  <ellipse cx="282" cy="204" rx="12" ry="4.5" transform="rotate(20 282 204)" fill="#166534"/>
+
+  <!-- Copper Chutney Ramekin -->
+  <circle cx="195" cy="195" r="24" fill="#b45309"/>
+  <circle cx="195" cy="195" r="19" fill="#15803d"/>
+  <circle cx="192" cy="192" r="5" fill="#4ade80" opacity="0.45"/>
+
+  <!-- Caption Tag -->
+  <text x="300" y="422" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#f59e0b" letter-spacing="1.5">
+    CHARCOAL TANDOOR &amp; COASTAL CATCH
+  </text>
+</svg>
