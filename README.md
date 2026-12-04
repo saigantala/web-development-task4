@@ -149,3 +149,5 @@ Add captured verification screenshots to `images/screenshots/` and link them bel
 - **Mobile Navigation Drawer (`375x812`):** `![Spice & Ember Mobile Navigation](images/screenshots/home-mobile.png)`
 - **Filtered Menu View (`Starters` Active):** `![Spice & Ember Filtered Menu](images/screenshots/menu-filtered.png)`
 - **Reservation Confirmation State:** `![Spice & Ember Reservation Confirmation](images/screenshots/contact-confirmation.png)`
+- <img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/38cf8442-80a2-4e13-b1c4-cba9be167df6" />
+
